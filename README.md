@@ -31,7 +31,7 @@
   - [`6874nc17958798560`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17958798560)
   - [`6874nc17958683320`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17958683320)
 - **RS 2000 G12.5** (FREE FOR 1 MONTH)
-  - [`6875nc17959520570`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17959520570)
+  - [`6875nc17959655500`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17959655500)
   - [`6875nc17958750700`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17958750700)
   - [`6875nc17958699930`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17958699930)
   - [`6875nc17958697070`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17958697070)
@@ -79,11 +79,11 @@
 ### Web Hosting
 
 - **Webhosting 2000** (30% OFF LIFETIME)
+  - [`5207nc17959655590`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17959655590)
   - [`5207nc17959595580`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17959595580)
   - [`5207nc17958674860`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17958674860)
   - [`5207nc17958671880`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17958671880)
   - [`5207nc17958643840`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17958643840)
-  - [`5207nc17957796450`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17957796450)
 - **Webhosting 4000** (30% OFF LIFETIME)
   - [`5208nc17958812780`](https://www.netcup.com/en/checkout/cart?gutschein=5208nc17958812780)
   - [`5208nc17958798740`](https://www.netcup.com/en/checkout/cart?gutschein=5208nc17958798740)
