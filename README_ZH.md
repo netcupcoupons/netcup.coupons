@@ -3,7 +3,7 @@
 # Netcup 优惠码与折扣券
 > 🏷️ 精选 Netcup 优惠券代码合集。自动检查检测并实时同步更新。
 
-⏰ **最后更新:** `2026-11-30 15:09:23 UTC`
+⏰ **最后更新:** `2026-11-30 15:14:42 UTC`
 
 ## 优惠码使用方式
 - 🚀 **一键直达兑换：** 直接点击下方任意优惠码链接，即可自动跳转至 Netcup 购物车并预填兑换该优惠券！
@@ -52,10 +52,10 @@
 ### VPS 虚拟服务器 (VPS)
 
 - **VPS 1000 G12.5** (免费体验 1 个月)
+  - [`6877nc17960516290`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17960516290)
   - [`6877nc17959990960`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17959990960)
   - [`6877nc17959773350`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17959773350)
   - [`6877nc17959666681`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17959666681)
-  - [`6877nc17959232670`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17959232670)
   - [`6877nc17958801590`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17958801590)
 - **VPS 2000 G12.5** (免费体验 1 个月)
   - [`6878nc17960512860`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17960512860)
@@ -70,6 +70,8 @@
   - [`6879nc17958700020`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17958700020)
   - [`6879nc17958674780`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17958674780)
 - **VPS 8000 G12.5** (免费体验 1 个月)
+  - [`6880nc17960516381`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17960516381)
+  - [`6880nc17960516380`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17960516380)
   - [`6880nc17960369930`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17960369930)
   - [`6880nc17958725430`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17958725430)
   - [`6880nc17957822251`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17957822251)
@@ -83,9 +85,14 @@
   - [`5207nc17959595580`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17959595580)
   - [`5207nc17958674860`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17958674860)
 - **Webhosting 4000** (30% 立减 LIFETIME)
+  - [`5208nc17960516472`](https://www.netcup.com/en/checkout/cart?gutschein=5208nc17960516472)
+  - [`5208nc17960516471`](https://www.netcup.com/en/checkout/cart?gutschein=5208nc17960516471)
+  - [`5208nc17960516470`](https://www.netcup.com/en/checkout/cart?gutschein=5208nc17960516470)
   - [`5208nc17960381190`](https://www.netcup.com/en/checkout/cart?gutschein=5208nc17960381190)
   - [`5208nc17960364380`](https://www.netcup.com/en/checkout/cart?gutschein=5208nc17960364380)
 - **Webhosting 8000** (30% 立减 LIFETIME)
+  - [`5209nc17960516581`](https://www.netcup.com/en/checkout/cart?gutschein=5209nc17960516581)
+  - [`5209nc17960516580`](https://www.netcup.com/en/checkout/cart?gutschein=5209nc17960516580)
   - [`5209nc17958747860`](https://www.netcup.com/en/checkout/cart?gutschein=5209nc17958747860)
   - [`5209nc17958708510`](https://www.netcup.com/en/checkout/cart?gutschein=5209nc17958708510)
   - [`5209nc17957776800`](https://www.netcup.com/en/checkout/cart?gutschein=5209nc17957776800)
