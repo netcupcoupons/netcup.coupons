@@ -3,7 +3,7 @@
 # Netcup Gutscheine & Rabattcodes
 > 🏷️ Eine kuratierte Liste von aktiven Netcup Gutscheincodes. Automatisch geprüft und in Echtzeit aktualisiert.
 
-⏰ **Zuletzt aktualisiert:** `2026-11-30 16:40:12 UTC`
+⏰ **Zuletzt aktualisiert:** `2026-11-30 16:44:55 UTC`
 
 ## Gutschein einlösen
 - 🚀 **Direkte Einlösung per Klick:** Klicken Sie einfach auf einen Gutscheincode unten, um den Netcup-Warenkorb direkt mit aktiviertem Gutscheincode aufzurufen!
@@ -25,9 +25,9 @@
 ### Root Server (RS)
 
 - **RS 1000 G12.5** (KOSTENLOS FÜR 2 MONATE)
+  - [`6874nc17960570750`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17960570750)
   - [`6874nc17960502900`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17960502900)
   - [`6874nc17959595500`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17959595500)
-  - [`6874nc17959235500`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17959235500)
   - [`6874nc17958889660`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17958889660)
   - [`6874nc17958683320`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17958683320)
 - **RS 2000 G12.5** (KOSTENLOS FÜR 1 MONAT)
