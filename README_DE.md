@@ -3,7 +3,7 @@
 # Netcup Gutscheine & Rabattcodes
 > 🏷️ Eine kuratierte Liste von aktiven Netcup Gutscheincodes. Automatisch geprüft und in Echtzeit aktualisiert.
 
-⏰ **Zuletzt aktualisiert:** `2026-11-30 15:52:58 UTC`
+⏰ **Zuletzt aktualisiert:** `2026-11-30 15:57:52 UTC`
 
 ## Gutschein einlösen
 - 🚀 **Direkte Einlösung per Klick:** Klicken Sie einfach auf einen Gutscheincode unten, um den Netcup-Warenkorb direkt mit aktiviertem Gutscheincode aufzurufen!
@@ -52,8 +52,8 @@
 ### Virtual Server (VPS)
 
 - **VPS 1000 G12.5** (KOSTENLOS FÜR 1 MONAT)
+  - [`6877nc17960542400`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17960542400)
   - [`6877nc17960516290`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17960516290)
-  - [`6877nc17959990960`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17959990960)
   - [`6877nc17959773350`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17959773350)
   - [`6877nc17959666681`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17959666681)
   - [`6877nc17958801590`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17958801590)
@@ -70,10 +70,10 @@
   - [`6879nc17960350660`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17960350660)
   - [`6879nc17958674780`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17958674780)
 - **VPS 8000 G12.5** (KOSTENLOS FÜR 1 MONAT)
+  - [`6880nc17960542490`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17960542490)
   - [`6880nc17960516381`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17960516381)
   - [`6880nc17960516380`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17960516380)
   - [`6880nc17960369930`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17960369930)
-  - [`6880nc17958725430`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17958725430)
   - [`6880nc17957822251`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17957822251)
 
 ### Webhosting

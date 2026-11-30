@@ -3,7 +3,7 @@
 # Netcup Voucher Codes
 > 🏷️ A curated collection of Netcup voucher codes. Checked automatically and synchronized in real-time.
 
-⏰ **Last Updated:** `2026-11-30 15:52:58 UTC`
+⏰ **Last Updated:** `2026-11-30 15:57:52 UTC`
 
 ## How to Redeem
 - 🚀 **Direct One-Click Redemption:** Click any voucher code below to open the Netcup shopping cart with the coupon code automatically pre-applied!
@@ -52,8 +52,8 @@
 ### VPS (Virtual Private Servers)
 
 - **VPS 1000 G12.5** (FREE FOR 1 MONTH)
+  - [`6877nc17960542400`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17960542400)
   - [`6877nc17960516290`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17960516290)
-  - [`6877nc17959990960`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17959990960)
   - [`6877nc17959773350`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17959773350)
   - [`6877nc17959666681`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17959666681)
   - [`6877nc17958801590`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17958801590)
@@ -70,10 +70,10 @@
   - [`6879nc17960350660`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17960350660)
   - [`6879nc17958674780`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17958674780)
 - **VPS 8000 G12.5** (FREE FOR 1 MONTH)
+  - [`6880nc17960542490`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17960542490)
   - [`6880nc17960516381`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17960516381)
   - [`6880nc17960516380`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17960516380)
   - [`6880nc17960369930`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17960369930)
-  - [`6880nc17958725430`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17958725430)
   - [`6880nc17957822251`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17957822251)
 
 ### Web Hosting
