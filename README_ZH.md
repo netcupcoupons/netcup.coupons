@@ -3,7 +3,7 @@
 # Netcup 优惠码与折扣券
 > 🏷️ 精选 Netcup 优惠券代码合集。自动检查检测并实时同步更新。
 
-⏰ **最后更新:** `2026-12-01 15:41:08 UTC`
+⏰ **最后更新:** `2026-12-01 15:45:52 UTC`
 
 ## 优惠码使用方式
 - 🚀 **一键直达兑换：** 直接点击下方任意优惠码链接，即可自动跳转至 Netcup 购物车并预填兑换该优惠券！
@@ -31,9 +31,9 @@
   - [`6874nc17960573570`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17960573570)
   - [`6874nc17958683320`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17958683320)
 - **RS 2000 G12.5** (免费体验 1 个月)
+  - [`6875nc17961399310`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17961399310)
   - [`6875nc17961379520`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17961379520)
   - [`6875nc17961077700`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17961077700)
-  - [`6875nc17960576400`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17960576400)
   - [`6875nc17960512610`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17960512610)
   - [`6875nc17959655500`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17959655500)
 - **RS 4000 G12.5** (立减 5 欧元)
