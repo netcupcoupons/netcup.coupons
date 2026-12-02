@@ -3,7 +3,7 @@
 # Netcup 优惠码与折扣券
 > 🏷️ 精选 Netcup 优惠券代码合集。自动检查检测并实时同步更新。
 
-⏰ **最后更新:** `2026-12-02 17:09:50 UTC`
+⏰ **最后更新:** `2026-12-02 18:04:56 UTC`
 
 ## 优惠码使用方式
 - 🚀 **一键直达兑换：** 直接点击下方任意优惠码链接，即可自动跳转至 Netcup 购物车并预填兑换该优惠券！
@@ -31,10 +31,10 @@
   - [`6874nc17961402160`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17961402160)
   - [`6874nc17961282830`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17961282830)
 - **RS 2000 G12.5** (免费体验 1 个月)
+  - [`6875nc17962330140`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17962330140)
   - [`6875nc17962039500`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17962039500)
   - [`6875nc17961711860`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17961711860)
   - [`6875nc17961613340`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17961613340)
-  - [`6875nc17961399310`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17961399310)
   - [`6875nc17961379520`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17961379520)
 - **RS 4000 G12.5** (立减 5 欧元)
   - [`36nc17833646274`](https://www.netcup.com/en/checkout/cart?gutschein=36nc17833646274)
@@ -58,11 +58,11 @@
   - [`6877nc17961107710`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17961107710)
   - [`6877nc17960843480`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17960843480)
 - **VPS 2000 G12.5** (免费体验 1 个月)
+  - [`6878nc17962332980`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17962332980)
   - [`6878nc17961785810`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17961785810)
   - [`6878nc17961708940`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17961708940)
   - [`6878nc17961627030`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17961627030)
   - [`6878nc17961553040`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17961553040)
-  - [`6878nc17961047660`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17961047660)
 - **VPS 4000 G12.5** (免费体验 1 个月)
   - [`6879nc17961700690`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17961700690)
   - [`6879nc17961678820`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17961678820)
