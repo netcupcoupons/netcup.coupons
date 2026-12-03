@@ -25,7 +25,7 @@
 ### Root 专用服务器 (RS)
 
 - **RS 1000 G12.5** (免费体验 2 个月)
-  - [`6874nc17962988560`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17962988560)
+  - [`6874nc17963025090`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17963025090)
   - [`6874nc17962985660`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17962985660)
   - [`6874nc17962801011`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17962801011)
   - [`6874nc17961922320`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17961922320)
@@ -52,7 +52,7 @@
 ### VPS 虚拟服务器 (VPS)
 
 - **VPS 1000 G12.5** (免费体验 1 个月)
-  - [`6877nc17962190200`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17962190200)
+  - [`6877nc17963025170`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17963025170)
   - [`6877nc17961379610`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17961379610)
   - [`6877nc17961271810`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17961271810)
   - [`6877nc17961107710`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17961107710)
