@@ -52,11 +52,11 @@
 ### Virtual Server (VPS)
 
 - **VPS 1000 G12.5** (KOSTENLOS FÜR 1 MONAT)
+  - [`6877nc17963588530`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17963588530)
   - [`6877nc17963465190`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17963465190)
   - [`6877nc17963219320`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17963219320)
   - [`6877nc17963025170`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17963025170)
   - [`6877nc17961271810`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17961271810)
-  - [`6877nc17961107710`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17961107710)
 - **VPS 2000 G12.5** (KOSTENLOS FÜR 1 MONAT)
   - [`6878nc17962706810`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17962706810)
   - [`6878nc17961785810`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17961785810)
