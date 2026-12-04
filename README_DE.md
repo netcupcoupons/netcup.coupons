@@ -31,7 +31,7 @@
   - [`6874nc17962801011`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17962801011)
   - [`6874nc17961922320`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17961922320)
 - **RS 2000 G12.5** (KOSTENLOS FÜR 1 MONAT)
-  - [`6875nc17963179940`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17963179940)
+  - [`6875nc17963692110`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17963692110)
   - [`6875nc17962330140`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17962330140)
   - [`6875nc17962039500`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17962039500)
   - [`6875nc17961711860`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17961711860)
