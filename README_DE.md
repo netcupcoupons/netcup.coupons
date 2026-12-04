@@ -58,7 +58,7 @@
   - [`6877nc17963219320`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17963219320)
   - [`6877nc17963025170`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17963025170)
 - **VPS 2000 G12.5** (KOSTENLOS FÜR 1 MONAT)
-  - [`6878nc17962706810`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17962706810)
+  - [`6878nc17964011810`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17964011810)
   - [`6878nc17961785810`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17961785810)
   - [`6878nc17961708940`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17961708940)
   - [`6878nc17961627030`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17961627030)
