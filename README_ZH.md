@@ -25,8 +25,8 @@
 ### Root 专用服务器 (RS)
 
 - **RS 1000 G12.5** (免费体验 2 个月)
+  - [`6874nc17963501740`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17963501740)
   - [`6874nc17963496050`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17963496050)
-  - [`6874nc17963219230`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17963219230)
   - [`6874nc17963025090`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17963025090)
   - [`6874nc17962801011`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17962801011)
   - [`6874nc17961922320`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17961922320)
