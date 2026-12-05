@@ -33,7 +33,6 @@
 - **RS 2000 G12.5** (KOSTENLOS FÜR 1 MONAT)
   - [`6875nc17963896810`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17963896810)
   - [`6875nc17962330140`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17962330140)
-  - [`6875nc17962039500`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17962039500)
   - [`6875nc17961711860`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17961711860)
   - [`6875nc17961379520`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17961379520)
 - **RS 4000 G12.5** (5,00 € RABATT)
