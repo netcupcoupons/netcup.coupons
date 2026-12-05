@@ -79,8 +79,8 @@
 ### Webhosting
 
 - **Webhosting 2000** (30% RABATT LIFETIME)
-  - [`5207nc17964599390`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17964599390)
-  - [`5207nc17963364660`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17963364660)
+  - [`5207nc17964633061`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17964633061)
+  - [`5207nc17964633060`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17964633060)
   - [`5207nc17963361780`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17963361780)
   - [`5207nc17962126900`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17962126900)
   - [`5207nc17961465440`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17961465440)
