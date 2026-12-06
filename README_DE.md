@@ -43,7 +43,7 @@
   - [`36nc17833646271`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17833646271)
   - [`36nc17833646270`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17833646270)
 - **RS 8000 G12.5** (KOSTENLOS FÜR 1 MONAT)
-  - [`6876nc17961596940`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17961596940)
+  - [`6876nc17965282420`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17965282420)
   - [`6876nc17961558590`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17961558590)
   - [`6876nc17961509330`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17961509330)
   - [`6876nc17961373780`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17961373780)
