@@ -3,7 +3,7 @@
 # Netcup Gutscheine & Rabattcodes
 > 🏷️ Eine kuratierte Liste von aktiven Netcup Gutscheincodes. Automatisch geprüft und in Echtzeit aktualisiert.
 
-⏰ **Zuletzt aktualisiert:** `2026-12-09 22:47:54 UTC`
+⏰ **Zuletzt aktualisiert:** `2026-12-09 22:52:54 UTC`
 
 ## Gutschein einlösen
 - 🚀 **Direkte Einlösung per Klick:** Klicken Sie einfach auf einen Gutscheincode unten, um den Netcup-Warenkorb direkt mit aktiviertem Gutscheincode aufzurufen!
@@ -43,10 +43,10 @@
   - [`36nc17833646271`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17833646271)
   - [`36nc17833646270`](https://www.netcup.com/de/checkout/warenkorb?gutschein=36nc17833646270)
 - **RS 8000 G12.5** (KOSTENLOS FÜR 1 MONAT)
+  - [`6876nc17968567390`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17968567390)
   - [`6876nc17968550560`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17968550560)
   - [`6876nc17968439620`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17968439620)
   - [`6876nc17965282420`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17965282420)
-  - [`6876nc17961373780`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17961373780)
   - [`6876nc17960381100`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6876nc17960381100)
 
 ### Virtual Server (VPS)
@@ -79,10 +79,10 @@
 ### Webhosting
 
 - **Webhosting 2000** (30% RABATT LIFETIME)
+  - [`5207nc17968567480`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17968567480)
   - [`5207nc17968481280`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17968481280)
   - [`5207nc17968243950`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17968243950)
   - [`5207nc17967482030`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17967482030)
-  - [`5207nc17967399390`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17967399390)
   - [`5207nc17961465440`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17961465440)
 - **Webhosting 4000** (30% RABATT LIFETIME)
   - [`5208nc17968436760`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5208nc17968436760)
