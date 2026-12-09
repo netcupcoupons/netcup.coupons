@@ -3,7 +3,7 @@
 # Netcup Gutscheine & Rabattcodes
 > 🏷️ Eine kuratierte Liste von aktiven Netcup Gutscheincodes. Automatisch geprüft und in Echtzeit aktualisiert.
 
-⏰ **Zuletzt aktualisiert:** `2026-12-09 17:19:45 UTC`
+⏰ **Zuletzt aktualisiert:** `2026-12-09 17:24:40 UTC`
 
 ## Gutschein einlösen
 - 🚀 **Direkte Einlösung per Klick:** Klicken Sie einfach auf einen Gutscheincode unten, um den Netcup-Warenkorb direkt mit aktiviertem Gutscheincode aufzurufen!
@@ -25,9 +25,9 @@
 ### Root Server (RS)
 
 - **RS 1000 G12.5** (KOSTENLOS FÜR 2 MONATE)
+  - [`6874nc17968370490`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17968370490)
   - [`6874nc17968216420`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17968216420)
   - [`6874nc17968062290`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17968062290)
-  - [`6874nc17967206700`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17967206700)
   - [`6874nc17967006470`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17967006470)
   - [`6874nc17966385150`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17966385150)
 - **RS 2000 G12.5** (KOSTENLOS FÜR 1 MONAT)
@@ -91,9 +91,9 @@
   - [`5208nc17961443460`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5208nc17961443460)
   - [`5208nc17961367960`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5208nc17961367960)
 - **Webhosting 8000** (30% RABATT LIFETIME)
+  - [`5209nc17968370580`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5209nc17968370580)
   - [`5209nc17967811690`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5209nc17967811690)
   - [`5209nc17961709030`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5209nc17961709030)
-  - [`5209nc17961506500`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5209nc17961506500)
   - [`5209nc17960516581`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5209nc17960516581)
   - [`5209nc17957776800`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5209nc17957776800)
 
