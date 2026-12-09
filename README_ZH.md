@@ -3,7 +3,7 @@
 # Netcup 优惠码与折扣券
 > 🏷️ 精选 Netcup 优惠券代码合集。自动检查检测并实时同步更新。
 
-⏰ **最后更新:** `2026-12-09 18:01:25 UTC`
+⏰ **最后更新:** `2026-12-09 18:06:10 UTC`
 
 ## 优惠码使用方式
 - 🚀 **一键直达兑换：** 直接点击下方任意优惠码链接，即可自动跳转至 Netcup 购物车并预填兑换该优惠券！
@@ -91,9 +91,9 @@
   - [`5208nc17961443460`](https://www.netcup.com/en/checkout/cart?gutschein=5208nc17961443460)
   - [`5208nc17961367960`](https://www.netcup.com/en/checkout/cart?gutschein=5208nc17961367960)
 - **Webhosting 8000** (30% 立减 LIFETIME)
+  - [`5209nc17968395500`](https://www.netcup.com/en/checkout/cart?gutschein=5209nc17968395500)
   - [`5209nc17968370580`](https://www.netcup.com/en/checkout/cart?gutschein=5209nc17968370580)
   - [`5209nc17967811690`](https://www.netcup.com/en/checkout/cart?gutschein=5209nc17967811690)
-  - [`5209nc17961709030`](https://www.netcup.com/en/checkout/cart?gutschein=5209nc17961709030)
   - [`5209nc17960516581`](https://www.netcup.com/en/checkout/cart?gutschein=5209nc17960516581)
   - [`5209nc17957776800`](https://www.netcup.com/en/checkout/cart?gutschein=5209nc17957776800)
 
