@@ -70,8 +70,8 @@
   - [`6879nc17961416060`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17961416060)
   - [`6879nc17958674780`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17958674780)
 - **VPS 8000 G12.5** (FREE FOR 1 MONTH)
+  - [`6880nc17969980280`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17969980280)
   - [`6880nc17969947780`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17969947780)
-  - [`6880nc17969425750`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17969425750)
   - [`6880nc17969318060`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17969318060)
   - [`6880nc17966795421`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17966795421)
   - [`6880nc17966795420`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17966795420)
@@ -91,11 +91,11 @@
   - [`5208nc17961503690`](https://www.netcup.com/en/checkout/cart?gutschein=5208nc17961503690)
   - [`5208nc17961367960`](https://www.netcup.com/en/checkout/cart?gutschein=5208nc17961367960)
 - **Webhosting 8000** (30% OFF LIFETIME)
-  - [`5209nc17969501070`](https://www.netcup.com/en/checkout/cart?gutschein=5209nc17969501070)
-  - [`5209nc17969445690`](https://www.netcup.com/en/checkout/cart?gutschein=5209nc17969445690)
-  - [`5209nc17969442610`](https://www.netcup.com/en/checkout/cart?gutschein=5209nc17969442610)
-  - [`5209nc17969307040`](https://www.netcup.com/en/checkout/cart?gutschein=5209nc17969307040)
-  - [`5209nc17957776800`](https://www.netcup.com/en/checkout/cart?gutschein=5209nc17957776800)
+  - [`5209nc17969977084`](https://www.netcup.com/en/checkout/cart?gutschein=5209nc17969977084)
+  - [`5209nc17969977083`](https://www.netcup.com/en/checkout/cart?gutschein=5209nc17969977083)
+  - [`5209nc17969977082`](https://www.netcup.com/en/checkout/cart?gutschein=5209nc17969977082)
+  - [`5209nc17969977081`](https://www.netcup.com/en/checkout/cart?gutschein=5209nc17969977081)
+  - [`5209nc17969977080`](https://www.netcup.com/en/checkout/cart?gutschein=5209nc17969977080)
 
 ## Technical Specifications
 ### Root Servers G12.5
