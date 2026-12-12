@@ -3,7 +3,7 @@
 # Netcup Gutscheine & Rabattcodes
 > 🏷️ Eine kuratierte Liste von aktiven Netcup Gutscheincodes. Automatisch geprüft und in Echtzeit aktualisiert.
 
-⏰ **Zuletzt aktualisiert:** `2026-12-12 01:51:27 UTC`
+⏰ **Zuletzt aktualisiert:** `2026-12-12 01:56:22 UTC`
 
 ## Gutschein einlösen
 - 🚀 **Direkte Einlösung per Klick:** Klicken Sie einfach auf einen Gutscheincode unten, um den Netcup-Warenkorb direkt mit aktiviertem Gutscheincode aufzurufen!
@@ -58,11 +58,11 @@
   - [`6877nc17969880510`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17969880510)
   - [`6877nc17969260100`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17969260100)
 - **VPS 2000 G12.5** (KOSTENLOS FÜR 1 MONAT)
+  - [`6878nc17970405510`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17970405510)
   - [`6878nc17970303700`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17970303700)
   - [`6878nc17970058090`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17970058090)
   - [`6878nc17969414550`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17969414550)
   - [`6878nc17969389620`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17969389620)
-  - [`6878nc17969136090`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17969136090)
 - **VPS 4000 G12.5** (KOSTENLOS FÜR 1 MONAT)
   - [`6879nc17970358900`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17970358900)
   - [`6879nc17969936300`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17969936300)
@@ -79,10 +79,10 @@
 ### Webhosting
 
 - **Webhosting 2000** (30% RABATT LIFETIME)
+  - [`5207nc17970405600`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17970405600)
   - [`5207nc17970075090`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17970075090)
   - [`5207nc17970055220`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17970055220)
   - [`5207nc17969921620`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17969921620)
-  - [`5207nc17969370330`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17969370330)
   - [`5207nc17968243950`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17968243950)
 - **Webhosting 4000** (30% RABATT LIFETIME)
   - [`5208nc17970336880`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5208nc17970336880)
