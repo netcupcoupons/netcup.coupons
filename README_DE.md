@@ -25,9 +25,9 @@
 ### Root Server (RS)
 
 - **RS 1000 G12.5** (KOSTENLOS FÜR 2 MONATE)
+  - [`6874nc17970795180`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17970795180)
   - [`6874nc17970041070`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17970041070)
   - [`6874nc17969944740`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17969944740)
-  - [`6874nc17969915430`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17969915430)
   - [`6874nc17969257160`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17969257160)
   - [`6874nc17969091950`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17969091950)
 - **RS 2000 G12.5** (KOSTENLOS FÜR 1 MONAT)
