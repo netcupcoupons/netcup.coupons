@@ -3,7 +3,7 @@
 # Netcup Voucher Codes
 > 🏷️ A curated collection of Netcup voucher codes. Checked automatically and synchronized in real-time.
 
-⏰ **Last Updated:** `2026-12-14 12:23:41 UTC`
+⏰ **Last Updated:** `2026-12-14 12:28:01 UTC`
 
 ## How to Redeem
 - 🚀 **Direct One-Click Redemption:** Click any voucher code below to open the Netcup shopping cart with the coupon code automatically pre-applied!
@@ -72,9 +72,9 @@
 - **VPS 8000 G12.5** (FREE FOR 1 MONTH)
   - [`6880nc17970762490`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17970762490)
   - [`6880nc17969980280`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17969980280)
-  - [`6880nc17969947780`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17969947780)
   - [`6880nc17969318060`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17969318060)
   - [`6880nc17966795421`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17966795421)
+  - [`6880nc17966795420`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17966795420)
 
 ### Web Hosting
 
