@@ -3,7 +3,7 @@
 # Netcup Gutscheine & Rabattcodes
 > 🏷️ Eine kuratierte Liste von aktiven Netcup Gutscheincodes. Automatisch geprüft und in Echtzeit aktualisiert.
 
-⏰ **Zuletzt aktualisiert:** `2026-12-14 18:00:05 UTC`
+⏰ **Zuletzt aktualisiert:** `2026-12-14 18:04:35 UTC`
 
 ## Gutschein einlösen
 - 🚀 **Direkte Einlösung per Klick:** Klicken Sie einfach auf einen Gutscheincode unten, um den Netcup-Warenkorb direkt mit aktiviertem Gutscheincode aufzurufen!
@@ -25,9 +25,8 @@
 ### Root Server (RS)
 
 - **RS 1000 G12.5** (KOSTENLOS FÜR 2 MONATE)
+  - [`6874nc17972714550`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17972714550)
   - [`6874nc17972647680`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17972647680)
-  - [`6874nc17972621850`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17972621850)
-  - [`6874nc17972592830`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17972592830)
   - [`6874nc17972577260`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17972577260)
   - [`6874nc17972272350`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17972272350)
 - **RS 2000 G12.5** (KOSTENLOS FÜR 1 MONAT)
@@ -52,10 +51,10 @@
 ### Virtual Server (VPS)
 
 - **VPS 1000 G12.5** (KOSTENLOS FÜR 1 MONAT)
+  - [`6877nc17972714580`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17972714580)
   - [`6877nc17972711910`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17972711910)
   - [`6877nc17971939070`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17971939070)
   - [`6877nc17970215700`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17970215700)
-  - [`6877nc17969883690`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17969883690)
   - [`6877nc17969880510`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17969880510)
 - **VPS 2000 G12.5** (KOSTENLOS FÜR 1 MONAT)
   - [`6878nc17972484370`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17972484370)
