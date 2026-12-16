@@ -3,7 +3,7 @@
 # Netcup Gutscheine & Rabattcodes
 > 🏷️ Eine kuratierte Liste von aktiven Netcup Gutscheincodes. Automatisch geprüft und in Echtzeit aktualisiert.
 
-⏰ **Zuletzt aktualisiert:** `2026-12-16 12:45:36 UTC`
+⏰ **Zuletzt aktualisiert:** `2026-12-16 12:50:24 UTC`
 
 ## Gutschein einlösen
 - 🚀 **Direkte Einlösung per Klick:** Klicken Sie einfach auf einen Gutscheincode unten, um den Netcup-Warenkorb direkt mit aktiviertem Gutscheincode aufzurufen!
@@ -25,11 +25,11 @@
 ### Root Server (RS)
 
 - **RS 1000 G12.5** (KOSTENLOS FÜR 2 MONATE)
+  - [`6874nc17974254070`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17974254070)
   - [`6874nc17974056750`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17974056750)
   - [`6874nc17973866090`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17973866090)
   - [`6874nc17973784750`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17973784750)
   - [`6874nc17973002550`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17973002550)
-  - [`6874nc17972717250`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17972717250)
 - **RS 2000 G12.5** (KOSTENLOS FÜR 1 MONAT)
   - [`6875nc17973137200`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17973137200)
   - [`6875nc17972735110`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17972735110)
@@ -64,11 +64,11 @@
   - [`6878nc17969414550`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17969414550)
   - [`6878nc17969389620`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17969389620)
 - **VPS 4000 G12.5** (KOSTENLOS FÜR 1 MONAT)
+  - [`6879nc17974254100`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17974254100)
   - [`6879nc17974174410`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17974174410)
   - [`6879nc17974171730`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17974171730)
   - [`6879nc17972670760`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17972670760)
   - [`6879nc17972499770`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17972499770)
-  - [`6879nc17964773380`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17964773380)
 - **VPS 8000 G12.5** (KOSTENLOS FÜR 1 MONAT)
   - [`6880nc17972701570`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17972701570)
   - [`6880nc17969980280`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6880nc17969980280)
