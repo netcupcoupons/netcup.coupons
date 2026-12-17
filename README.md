@@ -3,7 +3,7 @@
 # Netcup Voucher Codes
 > 🏷️ A curated collection of Netcup voucher codes. Checked automatically and synchronized in real-time.
 
-⏰ **Last Updated:** `2026-12-17 16:07:30 UTC`
+⏰ **Last Updated:** `2026-12-17 16:11:57 UTC`
 
 ## How to Redeem
 - 🚀 **Direct One-Click Redemption:** Click any voucher code below to open the Netcup shopping cart with the coupon code automatically pre-applied!
@@ -25,7 +25,7 @@
 ### Root Servers
 
 - **RS 1000 G12.5** (FREE FOR 2 MONTHS)
-  - [`6874nc17975223270`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17975223270)
+  - [`6874nc17975238990`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17975238990)
   - [`6874nc17975220590`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17975220590)
   - [`6874nc17975217930`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17975217930)
   - [`6874nc17974283480`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17974283480)
