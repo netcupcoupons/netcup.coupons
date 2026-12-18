@@ -3,7 +3,7 @@
 # Netcup Voucher Codes
 > 🏷️ A curated collection of Netcup voucher codes. Checked automatically and synchronized in real-time.
 
-⏰ **Last Updated:** `2026-12-18 07:49:28 UTC`
+⏰ **Last Updated:** `2026-12-18 07:53:48 UTC`
 
 ## How to Redeem
 - 🚀 **Direct One-Click Redemption:** Click any voucher code below to open the Netcup shopping cart with the coupon code automatically pre-applied!
@@ -79,9 +79,9 @@
 ### Web Hosting
 
 - **Webhosting 2000** (30% OFF LIFETIME)
+  - [`5207nc17975804170`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17975804170)
   - [`5207nc17974496790`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17974496790)
   - [`5207nc17974059350`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17974059350)
-  - [`5207nc17973005190`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17973005190)
   - [`5207nc17972603420`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17972603420)
   - [`5207nc17972592850`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17972592850)
 - **Webhosting 4000** (30% OFF LIFETIME)
