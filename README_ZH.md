@@ -3,7 +3,7 @@
 # Netcup 优惠码与折扣券
 > 🏷️ 精选 Netcup 优惠券代码合集。自动检查检测并实时同步更新。
 
-⏰ **最后更新:** `2026-12-20 23:51:16 UTC`
+⏰ **最后更新:** `2026-12-20 23:55:35 UTC`
 
 ## 优惠码使用方式
 - 🚀 **一键直达兑换：** 直接点击下方任意优惠码链接，即可自动跳转至 Netcup 购物车并预填兑换该优惠券！
@@ -52,11 +52,11 @@
 ### VPS 虚拟服务器 (VPS)
 
 - **VPS 1000 G12.5** (免费体验 1 个月)
+  - [`6877nc17978109230`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17978109230)
   - [`6877nc17977908970`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17977908970)
   - [`6877nc17977181080`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17977181080)
   - [`6877nc17977178510`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17977178510)
   - [`6877nc17975748100`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17975748100)
-  - [`6877nc17975131890`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17975131890)
 - **VPS 2000 G12.5** (免费体验 1 个月)
   - [`6878nc17977799610`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17977799610)
   - [`6878nc17977766460`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17977766460)
