@@ -3,7 +3,7 @@
 # Netcup Gutscheine & Rabattcodes
 > 🏷️ Eine kuratierte Liste von aktiven Netcup Gutscheincodes. Automatisch geprüft und in Echtzeit aktualisiert.
 
-⏰ **Zuletzt aktualisiert:** `2026-12-21 17:03:09 UTC`
+⏰ **Zuletzt aktualisiert:** `2026-12-21 17:07:30 UTC`
 
 ## Gutschein einlösen
 - 🚀 **Direkte Einlösung per Klick:** Klicken Sie einfach auf einen Gutscheincode unten, um den Netcup-Warenkorb direkt mit aktiviertem Gutscheincode aufzurufen!
@@ -79,8 +79,8 @@
 ### Webhosting
 
 - **Webhosting 2000** (30% RABATT LIFETIME)
+  - [`5207nc17978728370`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17978728370)
   - [`5207nc17978583430`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17978583430)
-  - [`5207nc17977705180`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17977705180)
   - [`5207nc17977360870`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17977360870)
   - [`5207nc17977026660`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17977026660)
   - [`5207nc17976324630`](https://www.netcup.com/de/checkout/warenkorb?gutschein=5207nc17976324630)
