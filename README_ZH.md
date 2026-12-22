@@ -3,7 +3,7 @@
 # Netcup 优惠码与折扣券
 > 🏷️ 精选 Netcup 优惠券代码合集。自动检查检测并实时同步更新。
 
-⏰ **最后更新:** `2026-12-22 21:25:33 UTC`
+⏰ **最后更新:** `2026-12-22 21:29:51 UTC`
 
 ## 优惠码使用方式
 - 🚀 **一键直达兑换：** 直接点击下方任意优惠码链接，即可自动跳转至 Netcup 购物车并预填兑换该优惠券！
@@ -25,11 +25,11 @@
 ### Root 专用服务器 (RS)
 
 - **RS 1000 G12.5** (免费体验 2 个月)
+  - [`6874nc17979749800`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17979749800)
   - [`6874nc17979747190`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17979747190)
   - [`6874nc17979537330`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17979537330)
   - [`6874nc17978695320`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17978695320)
   - [`6874nc17978682580`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17978682580)
-  - [`6874nc17977753590`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17977753590)
 - **RS 2000 G12.5** (免费体验 1 个月)
   - [`6875nc17979602260`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17979602260)
   - [`6875nc17979460850`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17979460850)
@@ -74,7 +74,6 @@
   - [`6880nc17979417620`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17979417620)
   - [`6880nc17978030590`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17978030590)
   - [`6880nc17969980280`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17969980280)
-  - [`6880nc17966795421`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17966795421)
 
 ### Web 虚拟主机 (Hosting)
 
