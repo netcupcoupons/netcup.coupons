@@ -3,7 +3,7 @@
 # Netcup Voucher Codes
 > 🏷️ A curated collection of Netcup voucher codes. Checked automatically and synchronized in real-time.
 
-⏰ **Last Updated:** `2026-12-25 08:44:43 UTC`
+⏰ **Last Updated:** `2026-12-25 08:49:06 UTC`
 
 ## How to Redeem
 - 🚀 **Direct One-Click Redemption:** Click any voucher code below to open the Netcup shopping cart with the coupon code automatically pre-applied!
@@ -58,23 +58,23 @@
   - [`6877nc17981388330`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17981388330)
   - [`6877nc17979706570`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17979706570)
 - **VPS 2000 G12.5** (FREE FOR 1 MONTH)
+  - [`6878nc17981885300`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17981885300)
   - [`6878nc17981527820`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17981527820)
   - [`6878nc17981464450`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17981464450)
   - [`6878nc17981227690`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17981227690)
   - [`6878nc17981217470`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17981217470)
-  - [`6878nc17981184350`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17981184350)
 - **VPS 4000 G12.5** (FREE FOR 1 MONTH)
+  - [`6879nc17981885320`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17981885320)
   - [`6879nc17981735600`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17981735600)
   - [`6879nc17981446720`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17981446720)
   - [`6879nc17981291700`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17981291700)
   - [`6879nc17981232790`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17981232790)
-  - [`6879nc17981146200`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17981146200)
 - **VPS 8000 G12.5** (FREE FOR 1 MONTH)
+  - [`6880nc17981885340`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17981885340)
   - [`6880nc17981725420`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17981725420)
   - [`6880nc17981651780`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17981651780)
   - [`6880nc17981294340`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17981294340)
   - [`6880nc17981148790`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17981148790)
-  - [`6880nc17979673480`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17979673480)
 
 ### Web Hosting
 
