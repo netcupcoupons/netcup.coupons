@@ -3,7 +3,7 @@
 # Netcup Voucher Codes
 > 🏷️ A curated collection of Netcup voucher codes. Checked automatically and synchronized in real-time.
 
-⏰ **Last Updated:** `2026-12-26 21:39:57 UTC`
+⏰ **Last Updated:** `2026-12-26 21:44:19 UTC`
 
 ## How to Redeem
 - 🚀 **Direct One-Click Redemption:** Click any voucher code below to open the Netcup shopping cart with the coupon code automatically pre-applied!
@@ -43,10 +43,10 @@
   - [`36nc17833646271`](https://www.netcup.com/en/checkout/cart?gutschein=36nc17833646271)
   - [`36nc17833646270`](https://www.netcup.com/en/checkout/cart?gutschein=36nc17833646270)
 - **RS 8000 G12.5** (FREE FOR 1 MONTH)
+  - [`6876nc17983214450`](https://www.netcup.com/en/checkout/cart?gutschein=6876nc17983214450)
   - [`6876nc17982970720`](https://www.netcup.com/en/checkout/cart?gutschein=6876nc17982970720)
   - [`6876nc17982924660`](https://www.netcup.com/en/checkout/cart?gutschein=6876nc17982924660)
   - [`6876nc17982485680`](https://www.netcup.com/en/checkout/cart?gutschein=6876nc17982485680)
-  - [`6876nc17981910780`](https://www.netcup.com/en/checkout/cart?gutschein=6876nc17981910780)
   - [`6876nc17981494900`](https://www.netcup.com/en/checkout/cart?gutschein=6876nc17981494900)
 
 ### VPS (Virtual Private Servers)
@@ -70,10 +70,10 @@
   - [`6879nc17981291700`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17981291700)
   - [`6879nc17981232790`](https://www.netcup.com/en/checkout/cart?gutschein=6879nc17981232790)
 - **VPS 8000 G12.5** (FREE FOR 1 MONTH)
+  - [`6880nc17983214470`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17983214470)
   - [`6880nc17983201750`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17983201750)
   - [`6880nc17983075110`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17983075110)
   - [`6880nc17982251680`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17982251680)
-  - [`6880nc17981885340`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17981885340)
   - [`6880nc17981725420`](https://www.netcup.com/en/checkout/cart?gutschein=6880nc17981725420)
 
 ### Web Hosting
