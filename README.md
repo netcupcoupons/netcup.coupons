@@ -3,7 +3,7 @@
 # Netcup Voucher Codes
 > 🏷️ A curated collection of Netcup voucher codes. Checked automatically and synchronized in real-time.
 
-⏰ **Last Updated:** `2026-12-26 13:49:53 UTC`
+⏰ **Last Updated:** `2026-12-26 13:54:15 UTC`
 
 ## How to Redeem
 - 🚀 **Direct One-Click Redemption:** Click any voucher code below to open the Netcup shopping cart with the coupon code automatically pre-applied!
@@ -25,9 +25,9 @@
 ### Root Servers
 
 - **RS 1000 G12.5** (FREE FOR 2 MONTHS)
+  - [`6874nc17982932390`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17982932390)
   - [`6874nc17982663200`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17982663200)
   - [`6874nc17982284690`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17982284690)
-  - [`6874nc17982279590`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17982279590)
   - [`6874nc17982274470`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17982274470)
   - [`6874nc17981250890`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17981250890)
 - **RS 2000 G12.5** (FREE FOR 1 MONTH)
@@ -79,11 +79,11 @@
 ### Web Hosting
 
 - **Webhosting 2000** (30% OFF LIFETIME)
+  - [`5207nc17982932410`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17982932410)
   - [`5207nc17982914390`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17982914390)
   - [`5207nc17982909270`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17982909270)
   - [`5207nc17982155400`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17982155400)
   - [`5207nc17981941300`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17981941300)
-  - [`5207nc17981791450`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17981791450)
 - **Webhosting 4000** (30% OFF LIFETIME)
   - [`5208nc17981335020`](https://www.netcup.com/en/checkout/cart?gutschein=5208nc17981335020)
   - [`5208nc17981243030`](https://www.netcup.com/en/checkout/cart?gutschein=5208nc17981243030)
