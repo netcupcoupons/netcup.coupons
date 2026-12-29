@@ -3,7 +3,7 @@
 # Netcup Gutscheine & Rabattcodes
 > 🏷️ Eine kuratierte Liste von aktiven Netcup Gutscheincodes. Automatisch geprüft und in Echtzeit aktualisiert.
 
-⏰ **Zuletzt aktualisiert:** `2026-12-29 11:02:56 UTC`
+⏰ **Zuletzt aktualisiert:** `2026-12-29 11:07:22 UTC`
 
 ## Gutschein einlösen
 - 🚀 **Direkte Einlösung per Klick:** Klicken Sie einfach auf einen Gutscheincode unten, um den Netcup-Warenkorb direkt mit aktiviertem Gutscheincode aufzurufen!
@@ -64,8 +64,8 @@
   - [`6878nc17982249090`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17982249090)
   - [`6878nc17981464450`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17981464450)
 - **VPS 4000 G12.5** (KOSTENLOS FÜR 1 MONAT)
+  - [`6879nc17985424240`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17985424240)
   - [`6879nc17984542460`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17984542460)
-  - [`6879nc17984321930`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17984321930)
   - [`6879nc17983191570`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17983191570)
   - [`6879nc17982881310`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17982881310)
   - [`6879nc17981232790`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6879nc17981232790)
