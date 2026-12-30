@@ -3,7 +3,7 @@
 # Netcup Gutscheine & Rabattcodes
 > 🏷️ Eine kuratierte Liste von aktiven Netcup Gutscheincodes. Automatisch geprüft und in Echtzeit aktualisiert.
 
-⏰ **Zuletzt aktualisiert:** `2026-12-30 05:31:09 UTC`
+⏰ **Zuletzt aktualisiert:** `2026-12-30 05:35:30 UTC`
 
 ## Gutschein einlösen
 - 🚀 **Direkte Einlösung per Klick:** Klicken Sie einfach auf einen Gutscheincode unten, um den Netcup-Warenkorb direkt mit aktiviertem Gutscheincode aufzurufen!
@@ -25,11 +25,11 @@
 ### Root Server (RS)
 
 - **RS 1000 G12.5** (KOSTENLOS FÜR 2 MONATE)
+  - [`6874nc17986089170`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17986089170)
   - [`6874nc17986076410`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17986076410)
   - [`6874nc17985705860`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17985705860)
   - [`6874nc17985570420`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17985570420)
   - [`6874nc17985368530`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17985368530)
-  - [`6874nc17984845330`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6874nc17984845330)
 - **RS 2000 G12.5** (KOSTENLOS FÜR 1 MONAT)
   - [`6875nc17986038140`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17986038140)
   - [`6875nc17985999830`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6875nc17985999830)
@@ -58,8 +58,8 @@
   - [`6877nc17985677151`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17985677151)
   - [`6877nc17985677150`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6877nc17985677150)
 - **VPS 2000 G12.5** (KOSTENLOS FÜR 1 MONAT)
+  - [`6878nc17986089180`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17986089180)
   - [`6878nc17985729390`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17985729390)
-  - [`6878nc17984678210`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17984678210)
   - [`6878nc17982447670`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17982447670)
   - [`6878nc17982249090`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17982249090)
   - [`6878nc17981464450`](https://www.netcup.com/de/checkout/warenkorb?gutschein=6878nc17981464450)
