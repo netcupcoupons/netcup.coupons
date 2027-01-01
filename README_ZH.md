@@ -3,7 +3,7 @@
 # Netcup 优惠码与折扣券
 > 🏷️ 精选 Netcup 优惠券代码合集。自动检查检测并实时同步更新。
 
-⏰ **最后更新:** `2027-01-01 03:46:14 UTC`
+⏰ **最后更新:** `2027-01-01 03:50:34 UTC`
 
 ## 优惠码使用方式
 - 🚀 **一键直达兑换：** 直接点击下方任意优惠码链接，即可自动跳转至 Netcup 购物车并预填兑换该优惠券！
@@ -52,11 +52,11 @@
 ### VPS 虚拟服务器 (VPS)
 
 - **VPS 1000 G12.5** (免费体验 1 个月)
+  - [`6877nc17987754221`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17987754221)
+  - [`6877nc17987754220`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17987754220)
   - [`6877nc17987381240`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17987381240)
   - [`6877nc17987210650`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17987210650)
   - [`6877nc17986216400`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17986216400)
-  - [`6877nc17985677153`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17985677153)
-  - [`6877nc17985677151`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17985677151)
 - **VPS 2000 G12.5** (免费体验 1 个月)
   - [`6878nc17987480170`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17987480170)
   - [`6878nc17985729390`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17985729390)
@@ -79,11 +79,11 @@
 ### Web 虚拟主机 (Hosting)
 
 - **Webhosting 2000** (30% 立减 LIFETIME)
+  - [`5207nc17987754230`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17987754230)
   - [`5207nc17986841880`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17986841880)
   - [`5207nc17986471110`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17986471110)
   - [`5207nc17986012560`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17986012560)
   - [`5207nc17985992150`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17985992150)
-  - [`5207nc17985729410`](https://www.netcup.com/en/checkout/cart?gutschein=5207nc17985729410)
 - **Webhosting 4000** (30% 立减 LIFETIME)
   - [`5208nc17987459840`](https://www.netcup.com/en/checkout/cart?gutschein=5208nc17987459840)
   - [`5208nc17987152140`](https://www.netcup.com/en/checkout/cart?gutschein=5208nc17987152140)
