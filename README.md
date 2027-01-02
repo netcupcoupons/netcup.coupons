@@ -3,7 +3,7 @@
 # Netcup Voucher Codes
 > 🏷️ A curated collection of Netcup voucher codes. Checked automatically and synchronized in real-time.
 
-⏰ **Last Updated:** `2027-01-02 07:23:06 UTC`
+⏰ **Last Updated:** `2027-01-02 07:27:28 UTC`
 
 ## How to Redeem
 - 🚀 **Direct One-Click Redemption:** Click any voucher code below to open the Netcup shopping cart with the coupon code automatically pre-applied!
@@ -25,10 +25,10 @@
 ### Root Servers
 
 - **RS 1000 G12.5** (FREE FOR 2 MONTHS)
+  - [`6874nc17988748320`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17988748320)
   - [`6874nc17988745740`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17988745740)
   - [`6874nc17988631340`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17988631340)
   - [`6874nc17988590670`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17988590670)
-  - [`6874nc17987639990`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17987639990)
   - [`6874nc17987111420`](https://www.netcup.com/en/checkout/cart?gutschein=6874nc17987111420)
 - **RS 2000 G12.5** (FREE FOR 1 MONTH)
   - [`6875nc17988616070`](https://www.netcup.com/en/checkout/cart?gutschein=6875nc17988616070)
@@ -52,11 +52,11 @@
 ### VPS (Virtual Private Servers)
 
 - **VPS 1000 G12.5** (FREE FOR 1 MONTH)
+  - [`6877nc17988748340`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17988748340)
   - [`6877nc17988304060`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17988304060)
   - [`6877nc17988293840`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17988293840)
   - [`6877nc17988072450`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17988072450)
   - [`6877nc17987914530`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17987914530)
-  - [`6877nc17987381240`](https://www.netcup.com/en/checkout/cart?gutschein=6877nc17987381240)
 - **VPS 2000 G12.5** (FREE FOR 1 MONTH)
   - [`6878nc17988674540`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17988674540)
   - [`6878nc17987924760`](https://www.netcup.com/en/checkout/cart?gutschein=6878nc17987924760)
